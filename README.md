@@ -1,18 +1,16 @@
 # Hey, I'm Kang 👋
 
-**Data Science @ UCL** | First Class Honours (81% Average)
+**Data Science 2027 @ UCL** | First Class Honours (81% Average)
 
 I enjoy building and working on things that help me :)
 
 Whether that's optimising badminton footwork so I can beat my friends, an app to help me figure out what to cook for dinner, or finding the best spots to stargaze, I like working on projects end to end: understanding the problem, exploring and learning through different approaches and then making something I (and others!) can use.
 
-So far, I've been lucky that my work has taken me across a wide range of industries such as banking, healthcare and engineering, from NLP and ETL data pipelines to internal software tools and optimisation. I’m interested in both how to extract data and how to best use it to derive insights.
-
-Overall I'm a pretty big fan of modelling and machine learning (MENACE is pretty cool for when it was made, look it up!). At UCL, my dissertation focuses on sampling as optimisation for machine learning.
+I'm a pretty big fan of modelling and machine learning (MENACE is pretty cool for when it was made, look it up!). At UCL, my dissertation focuses on sampling as optimisation for machine learning.
 
 Away from a screen, you'll probably find me playing badminton, baking, hiking or making dorodango.
 
-Currently: Data and AI Winter/Fall intern @ **TikTok**
+Currently: Data and AI  intern @ **TikTok**
 
 Previously: SWE Intern @ **NatWest Group** ·  Data Science/SDE Intern @ **IQVIA** ·  Technology Intern @ **Subsea7**
 
