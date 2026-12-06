@@ -10,9 +10,9 @@ I'm a pretty big fan of modelling and machine learning (MENACE is pretty cool fo
 
 Away from a screen, you'll probably find me playing badminton, baking, hiking or making dorodango.
 
-Currently: Data and AI  intern @ **TikTok**
+Currently: Data and AI intern @ **TikTok**
 
-Previously: SWE Intern @ **NatWest Group** ·  Data Science/SDE Intern @ **IQVIA** ·  Technology Intern @ **Subsea7**
+Previously: SWE Intern @ **NatWest Group** ·  Data Science Intern @ **IQVIA** ·  Technology Intern @ **Subsea7**
 
 ---
 
