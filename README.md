@@ -10,7 +10,7 @@ I'm a pretty big fan of modelling and machine learning (MENACE is pretty cool fo
 
 Away from a screen, you'll probably find me playing badminton, baking, hiking or making dorodango.
 
-Currently: Data and AI intern @ **TikTok**
+The next few months: Data and AI intern @ **TikTok** (3 months)  ·  SDE Intern Prime Video @ **Amazon** (3 months)
 
 Previously: SWE Intern @ **NatWest Group** ·  Data Science Intern @ **IQVIA** ·  Technology Intern @ **Subsea7**
 
